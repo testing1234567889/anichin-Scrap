@@ -1,16 +1,28 @@
 {
   "slider": [
     {
+      "title": "Shrouding the Heavens",
+      "url": "/shrouding-the-heavens/",
+      "slug": "shrouding-the-heavens",
+      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Wu Dong Qian Kun Season 7",
+      "url": "/wu-dong-qian-kun-season-7/",
+      "slug": "wu-dong-qian-kun-season-7",
+      "thumbnail": "/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp"
+    },
+    {
       "title": "A Record of A Mortal’s Journey to Immortality",
       "url": "/a-record-of-a-mortals-journey-to-immortality/",
       "slug": "a-record-of-a-mortals-journey-to-immortality",
       "thumbnail": "/wp-content/uploads/2020/07/554918.jpg"
     },
     {
-      "title": "Perfect World",
-      "url": "/perfect-world/",
-      "slug": "perfect-world",
-      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
+      "title": "BTTH SEASON 1-4",
+      "url": "/btth-full-s1-s4/",
+      "slug": "btth-full-s1-s4",
+      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
     },
     {
       "title": "Renegade Immortal",
@@ -25,6 +37,30 @@
       "thumbnail": "/wp-content/uploads/2026/11/BTTH-Movie-Battle-of-Two-Emperors-Cover-Subtitle-Indonesia.webp"
     },
     {
+      "title": "Azure Legacy",
+      "url": "/azure-legacy/",
+      "slug": "azure-legacy",
+      "thumbnail": "/wp-content/uploads/2023/06/Azure-Legacy-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Yi Nian Yong Heng Season 4",
+      "url": "/yi-nian-yong-heng-season-4/",
+      "slug": "yi-nian-yong-heng-season-4",
+      "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Perfect World",
+      "url": "/perfect-world/",
+      "slug": "perfect-world",
+      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Renegade Immortal Movie: Battle Of The Gods",
+      "url": "/renegade-immortal-movie-battle-of-the-gods/",
+      "slug": "renegade-immortal-movie-battle-of-the-gods",
+      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
+    },
+    {
       "title": "Soul Land 2: The Unrivaled Tang Sect",
       "url": "/soul-land-2-the-unrivaled-tang-sect/",
       "slug": "soul-land-2-the-unrivaled-tang-sect",
@@ -37,12 +73,6 @@
       "thumbnail": "/wp-content/uploads/2026/10/Renegade-Immortal-Movie-Slaying-The-Blood-Progenitor-Subtitle-Indonesia.webp"
     },
     {
-      "title": "Wu Dong Qian Kun Season 7",
-      "url": "/wu-dong-qian-kun-season-7/",
-      "slug": "wu-dong-qian-kun-season-7",
-      "thumbnail": "/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp"
-    },
-    {
       "title": "Tales of Herding Gods",
       "url": "/tales-of-herding-god/",
       "slug": "tales-of-herding-god",
@@ -53,39 +83,45 @@
       "url": "/oyen-pertempuran-akhir-sekte-misty-cloud/",
       "slug": "oyen-pertempuran-akhir-sekte-misty-cloud",
       "thumbnail": "/wp-content/uploads/2025/01/BTTH-SEASON-5-EPISODE-131-SUBTITLE-INDONESIA.webp"
-    },
-    {
-      "title": "BTTH SEASON 1-4",
-      "url": "/btth-full-s1-s4/",
-      "slug": "btth-full-s1-s4",
-      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
-    },
-    {
-      "title": "Yi Nian Yong Heng Season 4",
-      "url": "/yi-nian-yong-heng-season-4/",
-      "slug": "yi-nian-yong-heng-season-4",
-      "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Cover-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "Renegade Immortal Movie: Battle Of The Gods",
-      "url": "/renegade-immortal-movie-battle-of-the-gods/",
-      "slug": "renegade-immortal-movie-battle-of-the-gods",
-      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
-    },
-    {
-      "title": "Azure Legacy",
-      "url": "/azure-legacy/",
-      "slug": "azure-legacy",
-      "thumbnail": "/wp-content/uploads/2023/06/Azure-Legacy-Cover-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "Shrouding the Heavens",
-      "url": "/shrouding-the-heavens/",
-      "slug": "shrouding-the-heavens",
-      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
     }
   ],
   "latest": [
+    {
+      "title": "Lingwu Continent Episode 239 Subtitle Indonesia",
+      "url": "/lingwu-continent-episode-239-subtitle-indonesia/",
+      "slug": "lingwu-continent-episode-239-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2024/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
+      "episode": "Ep 239",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "One Slash to the Heavens Episode 21 Subtitle Indonesia",
+      "url": "/one-slash-to-the-heavens-episode-21-subtitle-indonesia/",
+      "slug": "one-slash-to-the-heavens-episode-21-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/One-Slash-to-the-Heavens.webp",
+      "episode": "Ep 21",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Against the Sky Supreme Episode 573 Subtitle Indonesia",
+      "url": "/against-the-sky-supreme-episode-573-subtitle-indonesia/",
+      "slug": "against-the-sky-supreme-episode-573-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2021/07/Against.webp",
+      "episode": "Ep 573",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Supreme God Emperor Episode 664 Subtitle Indonesia",
+      "url": "/supreme-god-emperor-episode-664-subtitle-indonesia/",
+      "slug": "supreme-god-emperor-episode-664-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
+      "episode": "Ep 664",
+      "type": "Donghua",
+      "status": null
+    },
     {
       "title": "Surviving The Apocalypse Episode 08 Subtitle Indonesia",
       "url": "/surviving-the-apocalypse-episode-08-subtitle-indonesia/",
@@ -213,38 +249,11 @@
       "status": null
     },
     {
-      "title": "Supreme God Emperor Episode 663 Subtitle Indonesia",
-      "url": "/supreme-god-emperor-episode-663-subtitle-indonesia/",
-      "slug": "supreme-god-emperor-episode-663-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2026/07/Supreme-God-Emperor-Subtitle-Indonesia.webp",
-      "episode": "Ep 663",
-      "type": "Donghua",
-      "status": null
-    },
-    {
       "title": "Soul Land 2: The Unrivaled Tang Sect Episode 182 Subtitle Indonesia",
       "url": "/soul-land-2-the-unrivaled-tang-sect-episode-182-subtitle-indonesia/",
       "slug": "soul-land-2-the-unrivaled-tang-sect-episode-182-subtitle-indonesia",
       "thumbnail": "/wp-content/uploads/2023/06/Soul-Land-2-The-Unrivaled-Tang-Sect-1.webp",
       "episode": "Ep 182",
-      "type": "Donghua",
-      "status": null
-    },
-    {
-      "title": "Lingwu Continent Episode 238 Subtitle Indonesia",
-      "url": "/lingwu-continent-episode-238-subtitle-indonesia/",
-      "slug": "lingwu-continent-episode-238-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2024/07/Lingwu-Continent-Subtitle-Indonesia-Anichin.site_.webp",
-      "episode": "Ep 238",
-      "type": "Donghua",
-      "status": null
-    },
-    {
-      "title": "Against the Sky Supreme Episode 572 Subtitle Indonesia",
-      "url": "/against-the-sky-supreme-episode-572-subtitle-indonesia/",
-      "slug": "against-the-sky-supreme-episode-572-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2021/07/Against.webp",
-      "episode": "Ep 572",
       "type": "Donghua",
       "status": null
     },
@@ -256,16 +265,7 @@
       "episode": "Ep 106",
       "type": "Donghua",
       "status": null
-    },
-    {
-      "title": "Eat Around the Mortal World Episode 40 Tamat Subtitle Indonesia",
-      "url": "/eat-around-the-mortal-world-episode-40-tamat-subtitle-indonesia/",
-      "slug": "eat-around-the-mortal-world-episode-40-tamat-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2025/11/Eat-Around-the-Mortal-World-Subtitle-Indonesia.webp",
-      "episode": "Ep 40",
-      "type": "Donghua",
-      "status": "Completed"
     }
   ],
-  "scraped_at": "2026-12-07T01:41:18.480891+00:00"
+  "scraped_at": "2026-12-07T10:53:19.111947+00:00"
 }
