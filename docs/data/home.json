@@ -1,16 +1,28 @@
 {
   "slider": [
     {
-      "title": "Shrouding the Heavens",
-      "url": "/shrouding-the-heavens/",
-      "slug": "shrouding-the-heavens",
-      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
+      "title": "Renegade Immortal Movie: Battle Of The Gods",
+      "url": "/renegade-immortal-movie-battle-of-the-gods/",
+      "slug": "renegade-immortal-movie-battle-of-the-gods",
+      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
     },
     {
-      "title": "Renegade Immortal Movie: Slaying The Blood Progenitor",
-      "url": "/renegade-immortal-movie-slaying-the-blood-progenitor/",
-      "slug": "renegade-immortal-movie-slaying-the-blood-progenitor",
-      "thumbnail": "/wp-content/uploads/2026/10/Renegade-Immortal-Movie-Slaying-The-Blood-Progenitor-Subtitle-Indonesia.webp"
+      "title": "Perfect World",
+      "url": "/perfect-world/",
+      "slug": "perfect-world",
+      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "A Record of A Mortal’s Journey to Immortality",
+      "url": "/a-record-of-a-mortals-journey-to-immortality/",
+      "slug": "a-record-of-a-mortals-journey-to-immortality",
+      "thumbnail": "/wp-content/uploads/2020/07/554918.jpg"
+    },
+    {
+      "title": "Tales of Herding Gods",
+      "url": "/tales-of-herding-god/",
+      "slug": "tales-of-herding-god",
+      "thumbnail": "/wp-content/uploads/2025/01/Tales-of-Herding-Gods-Episode-12-Subtitle-Indonesia.webp"
     },
     {
       "title": "BTTH SEASON 5",
@@ -25,6 +37,24 @@
       "thumbnail": "/wp-content/uploads/2024/09/Soul-Land-2-The-Unrivaled-Tang-Sect-Episode-65-Subtitle-Indonesia.webp"
     },
     {
+      "title": "Wu Dong Qian Kun Season 7",
+      "url": "/wu-dong-qian-kun-season-7/",
+      "slug": "wu-dong-qian-kun-season-7",
+      "thumbnail": "/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "BTTH SEASON 1-4",
+      "url": "/btth-full-s1-s4/",
+      "slug": "btth-full-s1-s4",
+      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
+    },
+    {
+      "title": "Renegade Immortal Movie: Slaying The Blood Progenitor",
+      "url": "/renegade-immortal-movie-slaying-the-blood-progenitor/",
+      "slug": "renegade-immortal-movie-slaying-the-blood-progenitor",
+      "thumbnail": "/wp-content/uploads/2026/10/Renegade-Immortal-Movie-Slaying-The-Blood-Progenitor-Subtitle-Indonesia.webp"
+    },
+    {
       "title": "BTTH Movie: Battle of Two Emperors",
       "url": "/btth-movie-battle-of-two-emperors/",
       "slug": "btth-movie-battle-of-two-emperors",
@@ -37,55 +67,52 @@
       "thumbnail": "/wp-content/uploads/2025/02/Renegade-Immortal-Episode-74-Subtitle-Indonesia.webp"
     },
     {
-      "title": "Perfect World",
-      "url": "/perfect-world/",
-      "slug": "perfect-world",
-      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "Azure Legacy",
-      "url": "/azure-legacy/",
-      "slug": "azure-legacy",
-      "thumbnail": "/wp-content/uploads/2023/06/Azure-Legacy-Cover-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "BTTH SEASON 1-4",
-      "url": "/btth-full-s1-s4/",
-      "slug": "btth-full-s1-s4",
-      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
-    },
-    {
-      "title": "Wu Dong Qian Kun Season 7",
-      "url": "/wu-dong-qian-kun-season-7/",
-      "slug": "wu-dong-qian-kun-season-7",
-      "thumbnail": "/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "A Record of A Mortal’s Journey to Immortality",
-      "url": "/a-record-of-a-mortals-journey-to-immortality/",
-      "slug": "a-record-of-a-mortals-journey-to-immortality",
-      "thumbnail": "/wp-content/uploads/2020/07/554918.jpg"
-    },
-    {
-      "title": "Renegade Immortal Movie: Battle Of The Gods",
-      "url": "/renegade-immortal-movie-battle-of-the-gods/",
-      "slug": "renegade-immortal-movie-battle-of-the-gods",
-      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
-    },
-    {
-      "title": "Tales of Herding Gods",
-      "url": "/tales-of-herding-god/",
-      "slug": "tales-of-herding-god",
-      "thumbnail": "/wp-content/uploads/2025/01/Tales-of-Herding-Gods-Episode-12-Subtitle-Indonesia.webp"
+      "title": "Shrouding the Heavens",
+      "url": "/shrouding-the-heavens/",
+      "slug": "shrouding-the-heavens",
+      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
     },
     {
       "title": "Yi Nian Yong Heng Season 4",
       "url": "/yi-nian-yong-heng-season-4/",
       "slug": "yi-nian-yong-heng-season-4",
       "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Azure Legacy",
+      "url": "/azure-legacy/",
+      "slug": "azure-legacy",
+      "thumbnail": "/wp-content/uploads/2023/06/Azure-Legacy-Cover-Subtitle-Indonesia.webp"
     }
   ],
   "latest": [
+    {
+      "title": "Yi Nian Yong Heng Season 4 Episode 24 Subtitle Indonesia",
+      "url": "/yi-nian-yong-heng-season-4-episode-24-subtitle-indonesia/",
+      "slug": "yi-nian-yong-heng-season-4-episode-24-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Subtitle-Indonesia.webp",
+      "episode": "Ep 24",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Shrouding the Heavens Episode 194 Subtitle Indonesia",
+      "url": "/shrouding-the-heavens-episode-194-subtitle-indonesia/",
+      "slug": "shrouding-the-heavens-episode-194-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2023/05/Shrouding-the-Heavens-Subtitle-Indonesia-3.webp",
+      "episode": "Ep 194",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Lord of the Ancient God Grave Episode 509 Subtitle Indonesia",
+      "url": "/lord-of-the-ancient-god-grave-episode-509-subtitle-indonesia/",
+      "slug": "lord-of-the-ancient-god-grave-episode-509-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
+      "episode": "Ep 509",
+      "type": "Donghua",
+      "status": null
+    },
     {
       "title": "100.000 Years of Refining Qi Episode 403 Subtitle Indonesia",
       "url": "/100-000-years-of-refining-qi-episode-403-subtitle-indonesia/",
@@ -204,15 +231,6 @@
       "status": null
     },
     {
-      "title": "Lord of the Ancient God Grave Episode 508 Subtitle Indonesia",
-      "url": "/lord-of-the-ancient-god-grave-episode-508-subtitle-indonesia/",
-      "slug": "lord-of-the-ancient-god-grave-episode-508-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
-      "episode": "Ep 508",
-      "type": "Donghua",
-      "status": null
-    },
-    {
       "title": "Beyond Time’s Gaze Episode 52 Subtitle Indonesia",
       "url": "/beyond-times-gaze-episode-52-subtitle-indonesia/",
       "slug": "beyond-times-gaze-episode-52-subtitle-indonesia",
@@ -247,25 +265,7 @@
       "episode": "Ep 183",
       "type": "Donghua",
       "status": null
-    },
-    {
-      "title": "The Great Ruler Chibi: Kota Kecil Great Qian Episode 41 Subtitle Indonesia",
-      "url": "/the-great-ruler-chibi-kota-kecil-great-qian-episode-41-subtitle-indonesia/",
-      "slug": "the-great-ruler-chibi-kota-kecil-great-qian-episode-41-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2026/08/The-Great-Ruler-Chibi-Kota-Kecil-Great-Qian-Subtitle-Indonesia.webp",
-      "episode": "Ep 41",
-      "type": "Donghua",
-      "status": null
-    },
-    {
-      "title": "Azure Legacy Episode 107 Subtitle Indonesia",
-      "url": "/azure-legacy-episode-107-subtitle-indonesia/",
-      "slug": "azure-legacy-episode-107-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2023/06/Azure-Legacy-Season-3-Subtitle-Indonesia.webp",
-      "episode": "Ep 107",
-      "type": "Donghua",
-      "status": null
     }
   ],
-  "scraped_at": "2026-12-15T04:21:36.617190+00:00"
+  "scraped_at": "2026-12-16T01:49:39.813985+00:00"
 }
