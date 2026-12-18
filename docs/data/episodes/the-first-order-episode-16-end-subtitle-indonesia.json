@@ -1,0 +1,106 @@
+{
+  "slug": "the-first-order-episode-16-end-subtitle-indonesia",
+  "title": "The First Order Episode 16 [END] Subtitle Indonesia",
+  "series_url": "/the-first-order/",
+  "series_slug": "the-first-order",
+  "primary_iframe": "https://ok.ru/videoembed/6309006084860",
+  "servers": [
+    {
+      "label": "OK.ru",
+      "iframe": "https://ok.ru/videoembed/6309006084860",
+      "has_ads": false
+    },
+    {
+      "label": "Dailymotion [Ads]",
+      "iframe": "https://player.nunadrama.sbs/index.php?video=k1keuhL5y95wOEzB25q&autoplay=1&mute=1",
+      "has_ads": false
+    },
+    {
+      "label": "Abyss [Ads]",
+      "iframe": "https://short.ink/dPCi8c9kE",
+      "has_ads": false
+    },
+    {
+      "label": "Doodstream [Ads]",
+      "iframe": "https://ds2play.com/e/8li4oeen2e2u5epgzxb0j4rbiieirtrv",
+      "has_ads": false
+    }
+  ],
+  "downloads": [
+    {
+      "quality": "360p",
+      "links": [
+        {
+          "label": "Mirrored",
+          "url": "https://clk.asia/6IKZmuMb"
+        },
+        {
+          "label": "Terabox",
+          "url": "https://clk.asia/yNU9s"
+        }
+      ]
+    },
+    {
+      "quality": "480p",
+      "links": [
+        {
+          "label": "Mirrored",
+          "url": "https://clk.asia/asbeL661"
+        },
+        {
+          "label": "Terabox",
+          "url": "https://clk.asia/k6vXqA"
+        }
+      ]
+    },
+    {
+      "quality": "720p",
+      "links": [
+        {
+          "label": "Mirrored",
+          "url": "https://clk.asia/UNeFYK"
+        },
+        {
+          "label": "Terabox",
+          "url": "https://clk.asia/ogFtNkP"
+        }
+      ]
+    },
+    {
+      "quality": "1080p",
+      "links": [
+        {
+          "label": "Mirrored",
+          "url": "https://clk.asia/alLg"
+        },
+        {
+          "label": "Terabox",
+          "url": "https://clk.asia/MH3L"
+        }
+      ]
+    }
+  ],
+  "info": {
+    "alter_title": "第一序列",
+    "rating": "7.89",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Sci-fi"
+    ],
+    "description": null,
+    "status": "Ongoing",
+    "studio": "Bu Keneng de Shijie,Flying Fish Studio,Passion Paint Animation",
+    "network": "Bilibili",
+    "release_date": "Jul 19, 2023",
+    "duration": "20 min per ep",
+    "season": "Summer 2023,Winter 2026",
+    "country": "China",
+    "type": "Donghua",
+    "total_episodes": "32"
+  },
+  "prev_url": "/the-first-order-episode-15-subtitle-indonesia/",
+  "next_url": null,
+  "scraped_at": "2026-12-18T14:38:05.724400+00:00"
+}
