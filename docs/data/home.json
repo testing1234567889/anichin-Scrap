@@ -1,10 +1,16 @@
 {
   "slider": [
     {
-      "title": "Renegade Immortal Movie: Battle Of The Gods",
-      "url": "/renegade-immortal-movie-battle-of-the-gods/",
-      "slug": "renegade-immortal-movie-battle-of-the-gods",
-      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
+      "title": "Yi Nian Yong Heng Season 4",
+      "url": "/yi-nian-yong-heng-season-4/",
+      "slug": "yi-nian-yong-heng-season-4",
+      "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "BTTH SEASON 5",
+      "url": "/oyen-pertempuran-akhir-sekte-misty-cloud/",
+      "slug": "oyen-pertempuran-akhir-sekte-misty-cloud",
+      "thumbnail": "/wp-content/uploads/2025/01/BTTH-SEASON-5-EPISODE-131-SUBTITLE-INDONESIA.webp"
     },
     {
       "title": "A Record of A Mortal’s Journey to Immortality",
@@ -13,10 +19,10 @@
       "thumbnail": "/wp-content/uploads/2020/07/554918.jpg"
     },
     {
-      "title": "Perfect World",
-      "url": "/perfect-world/",
-      "slug": "perfect-world",
-      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
+      "title": "Renegade Immortal Movie: Battle Of The Gods",
+      "url": "/renegade-immortal-movie-battle-of-the-gods/",
+      "slug": "renegade-immortal-movie-battle-of-the-gods",
+      "thumbnail": "/wp-content/uploads/2025/05/Renegade-Immortal-Movie-Battle-of-The-Gods-Subtitle-Indonesia-1.webp"
     },
     {
       "title": "Renegade Immortal Movie: Slaying The Blood Progenitor",
@@ -25,28 +31,16 @@
       "thumbnail": "/wp-content/uploads/2026/10/Renegade-Immortal-Movie-Slaying-The-Blood-Progenitor-Subtitle-Indonesia.webp"
     },
     {
-      "title": "Yi Nian Yong Heng Season 4",
-      "url": "/yi-nian-yong-heng-season-4/",
-      "slug": "yi-nian-yong-heng-season-4",
-      "thumbnail": "/wp-content/uploads/2026/07/Yi-Nian-Yong-Heng-Season-4-Cover-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "Soul Land 2: The Unrivaled Tang Sect",
-      "url": "/soul-land-2-the-unrivaled-tang-sect/",
-      "slug": "soul-land-2-the-unrivaled-tang-sect",
-      "thumbnail": "/wp-content/uploads/2024/09/Soul-Land-2-The-Unrivaled-Tang-Sect-Episode-65-Subtitle-Indonesia.webp"
-    },
-    {
-      "title": "Shrouding the Heavens",
-      "url": "/shrouding-the-heavens/",
-      "slug": "shrouding-the-heavens",
-      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
-    },
-    {
       "title": "Renegade Immortal",
       "url": "/renegade-immortal/",
       "slug": "renegade-immortal",
       "thumbnail": "/wp-content/uploads/2025/02/Renegade-Immortal-Episode-74-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "BTTH SEASON 1-4",
+      "url": "/btth-full-s1-s4/",
+      "slug": "btth-full-s1-s4",
+      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
     },
     {
       "title": "BTTH Movie: Battle of Two Emperors",
@@ -61,12 +55,6 @@
       "thumbnail": "/wp-content/uploads/2025/01/Tales-of-Herding-Gods-Episode-12-Subtitle-Indonesia.webp"
     },
     {
-      "title": "BTTH SEASON 1-4",
-      "url": "/btth-full-s1-s4/",
-      "slug": "btth-full-s1-s4",
-      "thumbnail": "/wp-content/uploads/2025/02/BTTH-FULL-SEASON-1-SEASON-2-SEASON-3-SEASON-4-SUBTITLE-INDONESIA.webp"
-    },
-    {
       "title": "Azure Legacy",
       "url": "/azure-legacy/",
       "slug": "azure-legacy",
@@ -79,13 +67,52 @@
       "thumbnail": "/wp-content/uploads/2026/11/Wu-Dong-Qian-Kun-Season-7-Subtitle-Indonesia.webp"
     },
     {
-      "title": "BTTH SEASON 5",
-      "url": "/oyen-pertempuran-akhir-sekte-misty-cloud/",
-      "slug": "oyen-pertempuran-akhir-sekte-misty-cloud",
-      "thumbnail": "/wp-content/uploads/2025/01/BTTH-SEASON-5-EPISODE-131-SUBTITLE-INDONESIA.webp"
+      "title": "Soul Land 2: The Unrivaled Tang Sect",
+      "url": "/soul-land-2-the-unrivaled-tang-sect/",
+      "slug": "soul-land-2-the-unrivaled-tang-sect",
+      "thumbnail": "/wp-content/uploads/2024/09/Soul-Land-2-The-Unrivaled-Tang-Sect-Episode-65-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Perfect World",
+      "url": "/perfect-world/",
+      "slug": "perfect-world",
+      "thumbnail": "/wp-content/uploads/2021/01/Perfect-World-Cover-Subtitle-Indonesia.webp"
+    },
+    {
+      "title": "Shrouding the Heavens",
+      "url": "/shrouding-the-heavens/",
+      "slug": "shrouding-the-heavens",
+      "thumbnail": "/wp-content/uploads/2024/12/Shrouding-the-Heavens-Episode-89-Subtitle-Indonesia.webp"
     }
   ],
   "latest": [
+    {
+      "title": "100.000 Years of Refining Qi Episode 407 Subtitle Indonesia",
+      "url": "/100-000-years-of-refining-qi-episode-407-subtitle-indonesia/",
+      "slug": "100-000-years-of-refining-qi-episode-407-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2023/02/100.000-Years-of-Refining-Qi-1.jpg",
+      "episode": "Ep 407",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Martial Master Episode 722 Subtitle Indonesia",
+      "url": "/martial-master-episode-722-subtitle-indonesia/",
+      "slug": "martial-master-episode-722-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
+      "episode": "Ep 722",
+      "type": "Donghua",
+      "status": null
+    },
+    {
+      "title": "Lord of the Ancient God Grave Episode 513 Subtitle Indonesia",
+      "url": "/lord-of-the-ancient-god-grave-episode-513-subtitle-indonesia/",
+      "slug": "lord-of-the-ancient-god-grave-episode-513-subtitle-indonesia",
+      "thumbnail": "/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
+      "episode": "Ep 513",
+      "type": "Donghua",
+      "status": null
+    },
     {
       "title": "Swallowed Star Episode 256 Subtitle Indonesia",
       "url": "/swallowed-star-episode-256-subtitle-indonesia/",
@@ -168,24 +195,6 @@
       "status": null
     },
     {
-      "title": "Martial Master Episode 721 Subtitle Indonesia",
-      "url": "/martial-master-episode-721-subtitle-indonesia/",
-      "slug": "martial-master-episode-721-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2026/07/MARTIAL-MASTER-SUBTITLE-INDONESIA.webp",
-      "episode": "Ep 721",
-      "type": "Donghua",
-      "status": null
-    },
-    {
-      "title": "Lord of the Ancient God Grave Episode 512 Subtitle Indonesia",
-      "url": "/lord-of-the-ancient-god-grave-episode-512-subtitle-indonesia/",
-      "slug": "lord-of-the-ancient-god-grave-episode-512-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2026/07/WAN-JIE-DU-ZUN-SUBTITLE-INDONESIA.webp",
-      "episode": "Ep 512",
-      "type": "Donghua",
-      "status": null
-    },
-    {
       "title": "Wu Dong Qian Kun Season 7 Episode 07 Subtitle Indonesia",
       "url": "/wu-dong-qian-kun-season-7-episode-07-subtitle-indonesia/",
       "slug": "wu-dong-qian-kun-season-7-episode-07-subtitle-indonesia",
@@ -200,15 +209,6 @@
       "slug": "a-record-of-a-mortals-journey-to-immortality-episode-206-subtitle-indonesia",
       "thumbnail": "/wp-content/uploads/2020/07/A-Record-of-A-Mortals-Journey-to-Immortality-Subtitle-Indonesia-1.webp",
       "episode": "Ep 206",
-      "type": "Donghua",
-      "status": null
-    },
-    {
-      "title": "100.000 Years of Refining Qi Episode 406 Subtitle Indonesia",
-      "url": "/100-000-years-of-refining-qi-episode-406-subtitle-indonesia/",
-      "slug": "100-000-years-of-refining-qi-episode-406-subtitle-indonesia",
-      "thumbnail": "/wp-content/uploads/2023/02/100.000-Years-of-Refining-Qi-1.jpg",
-      "episode": "Ep 406",
       "type": "Donghua",
       "status": null
     },
@@ -267,5 +267,5 @@
       "status": null
     }
   ],
-  "scraped_at": "2026-12-28T20:32:46.607418+00:00"
+  "scraped_at": "2026-12-29T04:06:14.587776+00:00"
 }
